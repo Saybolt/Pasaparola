@@ -5,15 +5,15 @@ https://pasaparola.vercel.app/
 
 ŞU AN HAZIR
 - Telefon ekranına kurulabilen PWA, uygulama ikonu ve manifest
-- 2 dakikalık oyun sayacı canlı sitede görünüyor
-- Vercel için e-posta hesapları ve bulut ilerleme eşitlemesi kaynak kodu hazırlandı
+- 3 dakikalık oyun sayacı hazır
+- Ad, soyad, e-posta, kullanıcı adı ve şifreyle kayıt; kullanıcı adı/e-posta ile giriş kaynak kodu hazırlandı
 - Hesap verisini kullanıcı başına ayıran Supabase tablo şeması hazırlandı
 
 İLK GEREKEN: HESAP SİSTEMİNİ AÇMAK
-1. Bu paketteki dosyaları GitHub deposunun köküne yükleyip Vercel'de yeniden yayınla.
-2. Supabase projesi oluştur; supabase-schema.sql dosyasını SQL Editor'da çalıştır.
-3. Vercel Environment Variables içine SUPABASE_URL ve SUPABASE_ANON_KEY değerlerini ekleyip yeniden deploy et.
-4. HESAP-KURULUM.txt içindeki adımları izle. Hesap açma ve cihazlar arası kayıt eşitleme ancak bu ayarlardan sonra açılır.
+1. Web sitesi güncellemesini GitHub'a gönderip Vercel dağıtımının tamamlanmasını bekle.
+2. Supabase SQL Editor'da supabase-schema.sql ve supabase-username-schema.sql dosyalarını çalıştır.
+3. Vercel Production ortamında SUPABASE_URL, SUPABASE_ANON_KEY ve SUPABASE_SECRET_KEY değişkenlerini tanımlayıp yeniden dağıtım yap.
+4. HESAP-KURULUM.txt içindeki ayrıntılı adımları izle. Hesap kaydı ve kullanıcı adıyla giriş, bu ayarlar yapılınca etkinleşir.
 
 GOOGLE PLAY İÇİN KALANLAR
 - Android uygulama paketi (AAB) ve kalıcı uygulama kimliği
@@ -21,6 +21,7 @@ GOOGLE PLAY İÇİN KALANLAR
 - Hesap silme seçeneği hem uygulama içinde hem de web üzerinden
 - Gizlilik politikası, mağaza görselleri, veri güvenliği beyanı ve içerik bilgileri
 - Play Console hesabı ve kapalı test aşaması
+- Yeni bireysel Play Console hesapları için Google'ın güncel kapalı test koşulu (12 test kullanıcısı, 14 gün)
 
 TWA notu
 Android uygulaması, aynı web sitesini tam ekran açan Trusted Web Activity olarak üretilebilir. Bu yöntem site sahipliğini Digital Asset Links ile doğrular. assetlinks.json dosyasındaki uygulama kimliği ve sertifika parmak izi ancak imza anahtarı belirlendikten sonra kesinleştirilebilir. Bu yüzden henüz örnek/uydurma bir doğrulama dosyası eklenmedi.

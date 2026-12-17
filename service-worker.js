@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kelime-cemberi-pwa-v31';
+const CACHE_NAME = 'kelime-cemberi-pwa-v32';
 const APP_FILES = [
   './index.html',
   './pasaparola.html',

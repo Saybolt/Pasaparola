@@ -15,7 +15,7 @@ GITHUB PAGES
 4. GitHub Pages adresi oluşunca telefonda da açabilirsin.
 
 ÖNEMLİ
-E-posta ile hesap oluşturma/giriş ve bulut eşitleme Supabase ayarları tamamlanınca çalışır. Kurulum için HESAP-KURULUM.txt dosyasını izle. Supabase bağlanana kadar kayıtlar cihazın yerel belleğinde tutulur.
+Kullanıcı adı/e-posta ve şifreyle hesap sistemi ile bulut eşitleme Supabase ayarları tamamlanınca çalışır. Kurulum için HESAP-KURULUM.txt dosyasını izle. Supabase bağlanana kadar kayıtlar cihazın yerel belleğinde tutulur.
 
 Yayınlamada klasörün içeriğini kök dizine koy. Eski server.js, package.json, data klasörü ve zip dosyalarını bu depoya ekleme.
 
@@ -29,4 +29,4 @@ Bağlaçlar ve ek kalıp fiiller için word-connectors.js ve word-phrases-extra.
 
 
 
-Hesap eşitlemesi için gereken dosyalar: api/account/[action].js, supabase-schema.sql ve HESAP-KURULUM.txt.
+Hesap eşitlemesi için gereken dosyalar: api/account/[action].js, supabase-schema.sql, supabase-username-schema.sql ve HESAP-KURULUM.txt.
